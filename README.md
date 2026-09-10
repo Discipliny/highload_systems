@@ -1,4 +1,4 @@
-[Журнал](https://docs.google.com/spreadsheets/d/1aA5Q0ital9v5CK3GNpz0vwRTUC_pWcC1UIgE6tN1H2Q/)
+[Журнал](https://docs.google.com/spreadsheets/d/1USKYdzzmIXXMNsVcuud3zI1CXnHZ0OK-vwK8WfNkBB4/)
 
 Цель курса - получить практические полезные навыки разработки на современном JVM стеке в написании серверов.
 
